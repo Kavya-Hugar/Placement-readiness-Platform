@@ -1,0 +1,151 @@
+/**
+ * KodNest Premium Build System — Components
+ */
+
+/* ─── BUTTONS ─── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-sm);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 500;
+  line-height: 1;
+  border-radius: var(--radius);
+  border: var(--border-width) solid transparent;
+  cursor: pointer;
+  transition: background-color var(--transition-base), border-color var(--transition-base), color var(--transition-base);
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background-color: var(--color-accent);
+  color: white;
+  border-color: var(--color-accent);
+}
+
+.btn-primary:hover {
+  background-color: #6B0000;
+  border-color: #6B0000;
+  color: white;
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.btn-secondary:hover {
+  border-color: var(--color-text);
+  background-color: transparent;
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--color-muted);
+  border-color: transparent;
+}
+
+.btn-ghost:hover {
+  color: var(--color-text);
+  background-color: rgba(17, 17, 17, 0.04);
+}
+
+/* ─── INPUTS ─── */
+.input,
+.textarea {
+  width: 100%;
+  padding: var(--space-xs) var(--space-sm);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+  background-color: white;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.input::placeholder,
+.textarea::placeholder {
+  color: var(--color-muted);
+}
+
+.input:focus,
+.textarea:focus {
+  border-color: var(--color-border-focus);
+  box-shadow: 0 0 0 1px var(--color-border-focus);
+  outline: none;
+}
+
+.textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* ─── CARDS ─── */
+.card {
+  background-color: white;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  padding: var(--space-md);
+  transition: border-color var(--transition-fast);
+}
+
+.card:hover {
+  border-color: rgba(17, 17, 17, 0.2);
+}
+
+/* ─── BADGES ─── */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px var(--space-xs);
+  font-family: var(--font-body);
+  font-size: var(--text-caption);
+  font-weight: 500;
+  line-height: 1;
+  border-radius: var(--radius);
+  border: var(--border-width) solid transparent;
+}
+
+.badge-neutral {
+  background-color: rgba(17, 17, 17, 0.06);
+  color: var(--color-muted);
+}
+
+.badge-progress {
+  background-color: rgba(139, 0, 0, 0.08);
+  color: var(--color-accent);
+  border-color: rgba(139, 0, 0, 0.2);
+}
+
+.badge-success {
+  background-color: rgba(90, 107, 74, 0.12);
+  color: var(--color-success);
+}
+
+.badge-shipped {
+  background-color: rgba(90, 107, 74, 0.12);
+  color: var(--color-success);
+}
+
+/* ─── PROMPT BOX (copyable) ─── */
+.prompt-box {
+  position: relative;
+  padding: var(--space-sm);
+  font-family: "Source Code Pro", ui-monospace, "Consolas", monospace;
+  font-size: var(--text-caption);
+  line-height: var(--leading-normal);
+  background-color: rgba(17, 17, 17, 0.04);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  color: var(--color-text);
+}
+
+.prompt-box code {
+  word-break: break-all;
+}

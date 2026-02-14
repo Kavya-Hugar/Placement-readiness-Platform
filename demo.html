@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KodNest Premium Build System — Layout Demo</title>
+  <link rel="stylesheet" href="design-system/index.css">
+</head>
+<body>
+  <div class="app-shell">
+    <!-- TOP BAR -->
+    <header class="top-bar">
+      <div class="top-bar__project">Project Name</div>
+      <div class="top-bar__progress">Step 2 / 5</div>
+      <div class="top-bar__status">
+        <span class="badge badge-progress">In Progress</span>
+      </div>
+    </header>
+
+    <!-- CONTEXT HEADER -->
+    <section class="context-header">
+      <h1>Define Your Interface</h1>
+      <p class="context-header__subtext">Describe the screens and flows your product needs.</p>
+    </section>
+
+    <!-- PRIMARY WORKSPACE + SECONDARY PANEL -->
+    <div class="workspace-layout">
+      <main class="primary-workspace">
+        <div class="card">
+          <h3>Primary Workspace</h3>
+          <p>This is where the main product interaction happens. Clean cards, predictable components, no crowding.</p>
+        </div>
+      </main>
+
+      <aside class="secondary-panel">
+        <div class="secondary-panel__title">Step Guidance</div>
+        <p class="secondary-panel__step">Brief explanation of what to do in this step.</p>
+        <div class="prompt-box">
+          <code>Sample copyable prompt text</code>
+        </div>
+        <div class="secondary-panel__actions">
+          <button class="btn btn-secondary">Copy</button>
+          <button class="btn btn-primary">Build in Lovable</button>
+          <button class="btn btn-ghost">It Worked</button>
+          <button class="btn btn-ghost">Error</button>
+          <button class="btn btn-ghost">Add Screenshot</button>
+        </div>
+      </aside>
+    </div>
+
+    <!-- PROOF FOOTER -->
+    <footer class="proof-footer">
+      <div class="proof-footer__checklist">
+        <label class="proof-footer__item">
+          <input type="checkbox" class="proof-footer__checkbox" aria-label="UI Built">
+          UI Built
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" class="proof-footer__checkbox" aria-label="Logic Working">
+          Logic Working
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" class="proof-footer__checkbox" aria-label="Test Passed">
+          Test Passed
+        </label>
+        <label class="proof-footer__item">
+          <input type="checkbox" class="proof-footer__checkbox" aria-label="Deployed">
+          Deployed
+        </label>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

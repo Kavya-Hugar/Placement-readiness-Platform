@@ -1,0 +1,70 @@
+/**
+ * KodNest Premium Build System — Error & Empty States
+ * Explain what went wrong + how to fix. Never blame user.
+ * Empty: provide next action, never feel dead.
+ */
+
+/* ─── ERROR STATE ─── */
+.error-state {
+  padding: var(--space-md);
+  border: var(--border-width) solid rgba(139, 0, 0, 0.2);
+  border-radius: var(--radius);
+  background-color: rgba(139, 0, 0, 0.04);
+}
+
+.error-state__title {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--space-xs);
+}
+
+.error-state__message {
+  font-size: var(--text-body);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+  margin-bottom: var(--space-sm);
+}
+
+.error-state__fix {
+  font-size: var(--text-caption);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+  margin-bottom: 0;
+}
+
+.error-state__fix strong {
+  color: var(--color-text);
+}
+
+/* ─── EMPTY STATE ─── */
+.empty-state {
+  padding: var(--space-xl);
+  text-align: center;
+  border: var(--border-width) dashed var(--color-border);
+  border-radius: var(--radius);
+  background-color: rgba(17, 17, 17, 0.02);
+}
+
+.empty-state__title {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: var(--space-xs);
+}
+
+.empty-state__description {
+  font-size: var(--text-body);
+  line-height: var(--leading-normal);
+  color: var(--color-muted);
+  margin-bottom: var(--space-md);
+  max-width: var(--text-max-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.empty-state__action {
+  margin-top: var(--space-md);
+}

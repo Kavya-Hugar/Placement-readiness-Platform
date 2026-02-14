@@ -1,0 +1,156 @@
+/**
+ * KodNest Premium Build System — Global Layout Structure
+ * [Top Bar] → [Context Header] → [Primary Workspace + Secondary Panel] → [Proof Footer]
+ */
+
+/* ─── APP SHELL ─── */
+.app-shell {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 0 var(--space-lg);
+}
+
+/* ─── TOP BAR ─── */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-sm) var(--space-lg);
+  border-bottom: var(--border-width) solid var(--color-border);
+  background-color: var(--color-bg);
+}
+
+.top-bar__project {
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.top-bar__progress {
+  font-family: var(--font-body);
+  font-size: var(--text-caption);
+  color: var(--color-muted);
+}
+
+.top-bar__status {
+  /* Badge sits here */
+}
+
+/* ─── CONTEXT HEADER ─── */
+.context-header {
+  padding: var(--space-lg) var(--space-lg) var(--space-md);
+}
+
+.context-header h1 {
+  margin-bottom: var(--space-xs);
+}
+
+.context-header__subtext {
+  font-size: var(--text-body-lg);
+  color: var(--color-muted);
+  line-height: var(--leading-normal);
+  max-width: var(--text-max-width);
+}
+
+/* ─── PRIMARY WORKSPACE + SECONDARY PANEL ─── */
+.workspace-layout {
+  display: flex;
+  gap: var(--layout-gap);
+  flex: 1;
+  padding: var(--space-md) var(--space-lg) var(--space-xl);
+}
+
+.primary-workspace {
+  flex: 7;
+  min-width: 0;
+}
+
+.secondary-panel {
+  flex: 3;
+  min-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+.secondary-panel__title {
+  font-family: var(--font-body);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-muted);
+  margin-bottom: var(--space-xs);
+}
+
+.secondary-panel__step {
+  font-size: var(--text-body);
+  line-height: var(--leading-normal);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.secondary-panel__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+/* ─── PROOF FOOTER ─── */
+.proof-footer {
+  padding: var(--space-md) var(--space-lg);
+  border-top: var(--border-width) solid var(--color-border);
+  background-color: var(--color-bg);
+}
+
+.proof-footer__checklist {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.proof-footer__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xs);
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  color: var(--color-text);
+}
+
+.proof-footer__checkbox {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+  background-color: white;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.proof-footer__checkbox:hover {
+  border-color: var(--color-muted);
+}
+
+.proof-footer__checkbox:checked {
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='white' d='M10.28 2.28L3.99 8.57 1.69 6.28l-.7.7 3 3 .71.71.7-.71 7-7z'/%3E%3C/svg%3E");
+}
+
+.proof-footer__checkbox:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
